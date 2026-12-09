@@ -18,7 +18,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&pause=5000&color=3FB8AE&background=00000000&center=false&vCenter=true&width=200&height=35&lines=%E2%9A%99%EF%B8%8F+ABOUT&repeat=false&duration=1" alt="ABOUT" />
 <table>
-<tr><td><a href="https://www.linkedin.com/in/mrinali-k-r/" target="_blank"><img src="https://img.shields.io/badge/CURRENT%20ROLE-1B0E14?style=flat-square&labelColor=E6B8C9&logoColor=white" /></a></td><td>Frontend Developer Intern @ Tap Invest</td></tr>
+<tr><td><a href="https://www.linkedin.com/in/mrinali-k-r/" target="_blank"><img src="https://img.shields.io/badge/CURRENT%20ROLE-1B0E14?style=flat-square&labelColor=E6B8C9&logoColor=white" /></a></td><td> SDE-1 (frontend) @ Tap Invest</td></tr>
 <tr><td><a href="https://www.linkedin.com/in/mrinali-k-r/" target="_blank"><img src="https://img.shields.io/badge/EDUCATION-1B0E14?style=flat-square&labelColor=C97D95&logoColor=white" /></a></td><td>B.E. CSE, NHCE — 2026</td></tr>
 <tr><td><a href="https://www.linkedin.com/in/mrinali-k-r/" target="_blank"><img src="https://img.shields.io/badge/PUBLICATIONS-1B0E14?style=flat-square&labelColor=8B3355&logoColor=white" /></a></td><td>2x Published Papers, IEEE</td></tr>
 <tr><td><a href="https://www.linkedin.com/in/mrinali-k-r/" target="_blank"><img src="https://img.shields.io/badge/LEADERSHIP-1B0E14?style=flat-square&labelColor=3D0F1F&logoColor=white" /></a></td><td>Ex-President, CSI NHCE Student Chapter</td></tr>
